@@ -4,7 +4,7 @@
     <uses-permission android:name="android.permission.INTERNET" />
 
     <application
-        android:label="Master Key Isak"
+        android:label="Master Key"
         android:allowBackup="false"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
 
