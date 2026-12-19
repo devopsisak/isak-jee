@@ -35,7 +35,7 @@ public class MainActivity extends Activity {
     private static final String SERVER_URL = "https://macisak.pythonanywhere.com/api/status/";
 
     /* >>> ONLY CHANGE THIS: put your 64-character sha256 hash between the quotes <<< */
-    private static final String PASS_HASH = "PUT_SHA256_HASH_HERE";
+    private static final String PASS_HASH = "7c0b46b25fb11caa0ae435e8c14fa400a062bc37443ba996dbb84479e6ce40cd";
 
     private static final String PREFS = "macchanger";
     private static final Pattern MAC_RE = Pattern.compile("^([0-9A-Fa-f]{2}:){5}[0-9A-Fa-f]{2}$");
